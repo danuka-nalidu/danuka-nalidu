@@ -8,7 +8,7 @@ I build full-stack web applications and real-time backend systems, and I care ab
 
 I spent a year as a Software Engineering Intern at Creative Software, working across Angular, Node.js, Socket.IO, REST APIs, automated testing, and CI/CD in an agile team.
 
-That work included a real-time chat system serving 1,000+ concurrent connections, 25+ Swagger-documented APIs that cut onboarding time by 30%, and 85% test coverage across 24+ on-time sprint releases.
+That work included a real-time chat system serving 1,000+ concurrent connections, Swagger-documented APIs that cut onboarding time by 30%, and 85% test coverage across 24+ on-time sprint releases.
 
 Beyond work, I build microservices, accessible mobile apps, and explainable AI research, which has been published at IEEE.
 
